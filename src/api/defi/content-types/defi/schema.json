@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "defis",
+  "info": {
+    "singularName": "defi",
+    "pluralName": "defis",
+    "displayName": "Défi scientifique",
+    "description": "Les 4 défis scientifiques du programme DemoCIS"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "numero": { "type": "integer", "required": true, "min": 1, "max": 4 },
+    "titre_fr": { "type": "string", "required": true },
+    "titre_en": { "type": "string" },
+    "sous_titre_fr": { "type": "string" },
+    "sous_titre_en": { "type": "string" },
+    "description_fr": { "type": "richtext", "required": true },
+    "description_en": { "type": "richtext" },
+    "description_complete_fr": { "type": "richtext" },
+    "description_complete_en": { "type": "richtext" },
+    "actions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.action-bilingue"
+    },
+    "image": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false
+    },
+    "couleur": { "type": "string" }
+  }
+}

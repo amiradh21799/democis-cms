@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_encart_bilingues",
+  "info": {
+    "displayName": "Encart bilingue",
+    "icon": "information"
+  },
+  "options": {},
+  "attributes": {
+    "titre_fr": {
+      "type": "string"
+    },
+    "titre_en": {
+      "type": "string"
+    },
+    "texte_fr": {
+      "type": "text"
+    },
+    "texte_en": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_ressources",
+  "info": {
+    "singularName": "page-ressources",
+    "pluralName": "page-ressources-list",
+    "displayName": "Page Ressources",
+    "description": "Textes de la page Ressources : publications, HAL, filtres, audiences"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "ress_lbl_fr":      { "type": "string" },
+    "ress_lbl_en":      { "type": "string" },
+    "ress_h1_fr":       { "type": "string" },
+    "ress_h1_en":       { "type": "string" },
+    "ress_p_fr":        { "type": "richtext" },
+    "ress_p_en":        { "type": "richtext" },
+    "aud0_fr":          { "type": "string" },
+    "aud0_en":          { "type": "string" },
+    "aud1_fr":          { "type": "string" },
+    "aud1_en":          { "type": "string" },
+    "aud2_fr":          { "type": "string" },
+    "aud2_en":          { "type": "string" },
+    "hal_h3_fr":        { "type": "string" },
+    "hal_h3_en":        { "type": "string" },
+    "hal_p_fr":         { "type": "richtext" },
+    "hal_p_en":         { "type": "richtext" },
+    "hal_btn_fr":       { "type": "string" },
+    "hal_btn_en":       { "type": "string" },
+    "filter_theme_fr":  { "type": "string" },
+    "filter_theme_en":  { "type": "string" },
+    "filter_labo_fr":   { "type": "string" },
+    "filter_labo_en":   { "type": "string" }
+  }
+}

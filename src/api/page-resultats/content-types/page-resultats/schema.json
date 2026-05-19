@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_resultats",
+  "info": {
+    "singularName": "page-resultats",
+    "pluralName": "page-resultats-list",
+    "displayName": "Page Résultats",
+    "description": "Textes de la page Résultats : baromètre, entrepôts de données, documentation"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "results_lbl_fr":  { "type": "string" },
+    "results_lbl_en":  { "type": "string" },
+    "results_h1_fr":   { "type": "string" },
+    "results_h1_en":   { "type": "string" },
+    "baro_live_fr":    { "type": "string" },
+    "baro_live_en":    { "type": "string" },
+    "baro_live_p_fr":  { "type": "richtext" },
+    "baro_live_p_en":  { "type": "richtext" },
+    "repos_h3_fr":     { "type": "string" },
+    "repos_h3_en":     { "type": "string" },
+    "repos_p_fr":      { "type": "richtext" },
+    "repos_p_en":      { "type": "richtext" },
+    "doc_h3_fr":       { "type": "string" },
+    "doc_h3_en":       { "type": "string" }
+  }
+}

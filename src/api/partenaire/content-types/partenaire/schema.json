@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "partenaires",
+  "info": {
+    "singularName": "partenaire",
+    "pluralName": "partenaires",
+    "displayName": "Partenaire",
+    "description": "Logos et liens des établissements partenaires du consortium"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "nom":        { "type": "string", "required": true },
+    "abreviation":{ "type": "string" },
+    "laboratoire":{ "type": "string" },
+    "region":     { "type": "string" },
+    "role":       { "type": "string" },
+    "couleur":    { "type": "string", "default": "#7e2429" },
+    "lat":        { "type": "decimal" },
+    "lng":        { "type": "decimal" },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "url":    { "type": "string" },
+    "ordre":  { "type": "integer", "default": 0 },
+    "national": { "type": "boolean", "default": false }
+  }
+}

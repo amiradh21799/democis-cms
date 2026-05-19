@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "publications",
+  "info": {
+    "singularName": "publication",
+    "pluralName": "publications",
+    "displayName": "Publication",
+    "description": "Articles scientifiques, rapports et données publiés par le consortium DemoCIS"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {},
+  "attributes": {
+    "titre_fr":      { "type": "string", "required": true },
+    "titre_en":      { "type": "string" },
+    "auteurs":       { "type": "string" },
+    "annee":         { "type": "integer" },
+    "type": {
+      "type": "enumeration",
+      "enum": ["article", "chapitre", "rapport", "these", "donnees", "autre"],
+      "default": "article"
+    },
+    "revue":         { "type": "string" },
+    "resume_fr":     { "type": "richtext" },
+    "resume_en":     { "type": "richtext" },
+    "lien_hal":      { "type": "string" },
+    "lien_doi":      { "type": "string" },
+    "lien_pdf":      { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+    "defi":          { "type": "integer", "min": 1, "max": 4 },
+    "laboratoire":   { "type": "string" },
+    "mots_cles":     { "type": "string" },
+    "acces_ouvert":  { "type": "boolean", "default": true },
+    "ordre":         { "type": "integer", "default": 0 }
+  }
+}

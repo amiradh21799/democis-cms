@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "evenements",
+  "info": {
+    "singularName": "evenement",
+    "pluralName": "evenements",
+    "displayName": "Événement (Agenda)",
+    "description": "Entrées de l'agenda affiché en sidebar et sur la home"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "jour": {
+      "type": "string",
+      "required": true,
+      "maxLength": 2
+    },
+    "mois_fr": {
+      "type": "string",
+      "required": true
+    },
+    "mois_en": {
+      "type": "string"
+    },
+    "etiquette": {
+      "type": "string",
+      "required": true
+    },
+    "nom_fr": {
+      "type": "string",
+      "required": true
+    },
+    "nom_en": {
+      "type": "string"
+    },
+    "urgent": {
+      "type": "boolean",
+      "default": false
+    },
+    "date_tri": {
+      "type": "date",
+      "required": true
+    }
+  }
+}

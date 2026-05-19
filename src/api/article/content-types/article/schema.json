@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": {
+    "singularName": "article",
+    "pluralName": "articles",
+    "displayName": "Actualité",
+    "description": "Articles de news, événements, séminaires, appels à communication"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title_fr": { "type": "string", "required": true },
+    "title_en": { "type": "string" },
+    "description_fr": { "type": "richtext" },
+    "description_en": { "type": "richtext" },
+    "body_fr": { "type": "json" },
+    "body_en": { "type": "json" },
+    "type": {
+      "type": "enumeration",
+      "enum": ["news", "event", "seminar", "cfp", "job", "publication"],
+      "default": "news",
+      "required": true
+    },
+    "date": { "type": "date" },
+    "end_date": { "type": "date" },
+    "date_display": { "type": "string" },
+    "location": { "type": "string" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "defi_tag": { "type": "string" },
+    "event_language": { "type": "string" },
+    "url": { "type": "string" },
+    "url_label_fr": { "type": "string" },
+    "url_label_en": { "type": "string" },
+    "badge_fr": { "type": "string" },
+    "badge_en": { "type": "string" }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Médias du site",
+    "description": "Logos et image hero — pour les textes, utiliser les types Page ci-dessus"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "logo_principal":  { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "logo_france2030": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "hero_slides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.hero-slide"
+    }
+  }
+}

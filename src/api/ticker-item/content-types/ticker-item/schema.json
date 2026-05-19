@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ticker_items",
+  "info": {
+    "singularName": "ticker-item",
+    "pluralName": "ticker-items",
+    "displayName": "Ticker (bandeau)",
+    "description": "Messages défilants du bandeau d'annonces"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "tag_fr": { "type": "string" },
+    "tag_en": { "type": "string" },
+    "date_fr": { "type": "string" },
+    "date_en": { "type": "string" },
+    "titre_fr": { "type": "string", "required": true },
+    "titre_en": { "type": "string" },
+    "couleur": { "type": "string" },
+    "ordre": { "type": "integer", "default": 0 }
+  }
+}

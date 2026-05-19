@@ -1,0 +1,19 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_defis",
+  "info": {
+    "singularName": "page-defis",
+    "pluralName": "page-defis-list",
+    "displayName": "Page Les Défis",
+    "description": "Textes de la page Les 4 Défis Scientifiques"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "defis_hero_lbl_fr": { "type": "string" },
+    "defis_hero_lbl_en": { "type": "string" },
+    "defis_hero_h1_fr":  { "type": "string" },
+    "defis_hero_h1_en":  { "type": "string" },
+    "defis_hero_p_fr":   { "type": "richtext" },
+    "defis_hero_p_en":   { "type": "richtext" }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_actualites",
+  "info": {
+    "singularName": "page-actualites",
+    "pluralName": "page-actualites-list",
+    "displayName": "Page Actualités",
+    "description": "Textes de la page Actualités : hero, newsletter, filtres"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "actu_hero_lbl_fr":  { "type": "string" },
+    "actu_hero_lbl_en":  { "type": "string" },
+    "actu_hero_h1_fr":   { "type": "string" },
+    "actu_hero_h1_en":   { "type": "string" },
+    "actu_hero_p_fr":    { "type": "richtext" },
+    "actu_hero_p_en":    { "type": "richtext" },
+    "upcoming_fr":       { "type": "string" },
+    "upcoming_en":       { "type": "string" },
+    "filter_type_fr":    { "type": "string" },
+    "filter_type_en":    { "type": "string" },
+    "newsletter_fr":     { "type": "string" },
+    "newsletter_en":     { "type": "string" },
+    "newsletter_p_fr":   { "type": "richtext" },
+    "newsletter_p_en":   { "type": "richtext" },
+    "newsletter_ph_fr":  { "type": "string" },
+    "newsletter_ph_en":  { "type": "string" },
+    "subscribe_fr":      { "type": "string" },
+    "subscribe_en":      { "type": "string" }
+  }
+}

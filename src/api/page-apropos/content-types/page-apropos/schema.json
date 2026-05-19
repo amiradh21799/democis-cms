@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_apropos",
+  "info": {
+    "singularName": "page-apropos",
+    "pluralName": "page-apropos-list",
+    "displayName": "Page À Propos",
+    "description": "Tous les textes de la page À Propos : gouvernance, copil, financement"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "about_h1_fr":          { "type": "string" },
+    "about_h1_en":          { "type": "string" },
+    "about_gov_fr":         { "type": "string" },
+    "about_gov_en":         { "type": "string" },
+    "about_gov_p_fr":       { "type": "richtext" },
+    "about_gov_p_en":       { "type": "richtext" },
+    "about_coord_fr":       { "type": "string" },
+    "about_coord_en":       { "type": "string" },
+    "about_copil_fr":       { "type": "string" },
+    "about_copil_en":       { "type": "string" },
+    "about_copil_p_fr":     { "type": "richtext" },
+    "about_copil_p_en":     { "type": "richtext" },
+    "about_ur_fr":          { "type": "string" },
+    "about_ur_en":          { "type": "string" },
+    "about_consortium_fr":  { "type": "string" },
+    "about_consortium_en":  { "type": "string" },
+    "about_finance_fr":     { "type": "string" },
+    "about_finance_en":     { "type": "string" },
+    "about_finance_p_fr":   { "type": "richtext" },
+    "about_finance_p_en":   { "type": "richtext" }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "researchers",
+  "info": {
+    "singularName": "researcher",
+    "pluralName": "researchers",
+    "displayName": "Chercheur·se",
+    "description": "Membres du consortium DemoCIS"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "first_name": {
+      "type": "string",
+      "required": true
+    },
+    "last_name": {
+      "type": "string",
+      "required": true
+    },
+    "institution": {
+      "type": "string"
+    },
+    "defi": {
+      "type": "integer"
+    },
+    "sous_defi": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "statut": {
+      "type": "string"
+    },
+    "bio_fr": {
+      "type": "richtext"
+    },
+    "bio_en": {
+      "type": "richtext"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

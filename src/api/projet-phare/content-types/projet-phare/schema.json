@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projets_phares",
+  "info": {
+    "singularName": "projet-phare",
+    "pluralName": "projets-phares",
+    "displayName": "Projet phare",
+    "description": "Projets phares affichés en flip cards sur les pages défis"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {},
+  "attributes": {
+    "titre_fr":               { "type": "string", "required": true },
+    "titre_en":               { "type": "string" },
+    "accroche_fr":            { "type": "text" },
+    "accroche_en":            { "type": "text" },
+    "description_fr":         { "type": "richtext" },
+    "description_en":         { "type": "richtext" },
+    "defi":                   { "type": "integer", "required": true, "min": 1, "max": 4 },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "lien_url":               { "type": "string" },
+    "lien_label_fr":          { "type": "string" },
+    "lien_label_en":          { "type": "string" },
+    "ordre":                  { "type": "integer", "default": 0 }
+  }
+}

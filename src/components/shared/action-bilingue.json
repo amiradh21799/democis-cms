@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_action_bilingues",
+  "info": {
+    "displayName": "Action bilingue",
+    "icon": "list"
+  },
+  "options": {},
+  "attributes": {
+    "texte_fr": {
+      "type": "string",
+      "required": true
+    },
+    "texte_en": {
+      "type": "string"
+    }
+  }
+}

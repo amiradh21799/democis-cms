@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_hero_slides",
+  "info": {
+    "displayName": "Slide hero",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "legende_fr": { "type": "string" },
+    "legende_en": { "type": "string" }
+  }
+}

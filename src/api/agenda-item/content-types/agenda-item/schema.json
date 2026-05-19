@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "agenda_items",
+  "info": {
+    "singularName": "agenda-item",
+    "pluralName": "agenda-items",
+    "displayName": "Événement agenda",
+    "description": "Événements de l'agenda DemoCIS"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "titre_fr": { "type": "string", "required": true },
+    "titre_en": { "type": "string" },
+    "date": { "type": "date", "required": true },
+    "categorie_fr": { "type": "string" },
+    "categorie_en": { "type": "string" },
+    "categorie_css": { "type": "string" },
+    "lieu": { "type": "string" },
+    "defi_num": { "type": "integer" },
+    "description_fr": { "type": "richtext" },
+    "description_en": { "type": "richtext" },
+    "couleur": { "type": "string" },
+    "icone": { "type": "string" },
+    "hot": { "type": "boolean", "default": false }
+  }
+}

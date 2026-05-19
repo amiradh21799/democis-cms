@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "chiffres_cles",
+  "info": {
+    "singularName": "chiffres-cles",
+    "pluralName": "chiffres-cles-list",
+    "displayName": "Chiffres clés",
+    "description": "Les 4 statistiques affichées sur la page d'accueil (financement, durée, partenaires, chercheurs)"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "stat1_valeur":    { "type": "integer", "default": 9 },
+    "stat1_unite_fr":  { "type": "string",  "default": "M€" },
+    "stat1_unite_en":  { "type": "string",  "default": "M€" },
+    "stat1_label_fr":  { "type": "string",  "default": "Financés par France 2030" },
+    "stat1_label_en":  { "type": "string",  "default": "Funded by France 2030" },
+
+    "stat2_valeur":    { "type": "integer", "default": 7 },
+    "stat2_unite_fr":  { "type": "string",  "default": "ans" },
+    "stat2_unite_en":  { "type": "string",  "default": "yrs" },
+    "stat2_label_fr":  { "type": "string",  "default": "Durée du projet" },
+    "stat2_label_en":  { "type": "string",  "default": "Project duration" },
+
+    "stat3_valeur":    { "type": "integer", "default": 8 },
+    "stat3_unite_fr":  { "type": "string",  "default": "" },
+    "stat3_unite_en":  { "type": "string",  "default": "" },
+    "stat3_label_fr":  { "type": "string",  "default": "Établissements partenaires" },
+    "stat3_label_en":  { "type": "string",  "default": "Partner institutions" },
+
+    "stat4_valeur":    { "type": "integer", "default": 336 },
+    "stat4_unite_fr":  { "type": "string",  "default": "" },
+    "stat4_unite_en":  { "type": "string",  "default": "" },
+    "stat4_label_fr":  { "type": "string",  "default": "Chercheur·ses" },
+    "stat4_label_en":  { "type": "string",  "default": "Researchers" },
+
+    "titre_fr": { "type": "string", "default": "Chiffres clés" },
+    "titre_en": { "type": "string", "default": "Key figures" }
+  }
+}

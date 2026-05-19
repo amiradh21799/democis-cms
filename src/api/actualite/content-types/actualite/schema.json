@@ -1,0 +1,102 @@
+{
+  "kind": "collectionType",
+  "collectionName": "actualites",
+  "info": {
+    "singularName": "actualite",
+    "pluralName": "actualites",
+    "displayName": "Actualité",
+    "description": "Articles d'actualité, événements, séminaires, appels à communications"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titre_fr": {
+      "type": "string",
+      "required": true
+    },
+    "titre_en": {
+      "type": "string"
+    },
+    "extrait_fr": {
+      "type": "richtext",
+      "required": true
+    },
+    "extrait_en": {
+      "type": "richtext"
+    },
+    "corps_fr": {
+      "type": "blocks"
+    },
+    "corps_en": {
+      "type": "blocks"
+    },
+    "image": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false
+    },
+    "categorie": {
+      "type": "enumeration",
+      "enum": ["event", "seminar", "recruitment", "call", "news", "anr"],
+      "required": true,
+      "default": "news"
+    },
+    "date_affichage_fr": {
+      "type": "string"
+    },
+    "date_affichage_en": {
+      "type": "string"
+    },
+    "date_tri": {
+      "type": "date"
+    },
+    "etiquette_defi": {
+      "type": "string"
+    },
+    "lieu": {
+      "type": "string"
+    },
+    "langue_evenement": {
+      "type": "string"
+    },
+    "lien_url": {
+      "type": "string"
+    },
+    "lien_label_fr": {
+      "type": "string"
+    },
+    "lien_label_en": {
+      "type": "string"
+    },
+    "lien_externe": {
+      "type": "boolean",
+      "default": false
+    },
+    "mis_en_avant": {
+      "type": "boolean",
+      "default": false
+    },
+    "encart": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.encart-bilingue"
+    },
+    "cycle_titre_fr": {
+      "type": "string"
+    },
+    "cycle_titre_en": {
+      "type": "string"
+    },
+    "cycle_texte_fr": {
+      "type": "richtext"
+    },
+    "cycle_texte_en": {
+      "type": "richtext"
+    },
+    "cycle_url": {
+      "type": "string"
+    }
+  }
+}
